@@ -23,4 +23,4 @@ This is a proposed approach, not a tested Visio implementation. Alternative tool
 
 [All projects](../README.md) · [Contribute](../../CONTRIBUTING.md)
 
-Thoughts about who Santa actually visits. [Philosophy](Philosophy.md)
+Which children does Santa visit? [A world as we wish it to be](world-as-we-wish.md)
