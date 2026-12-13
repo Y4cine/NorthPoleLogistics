@@ -23,4 +23,4 @@ This is a proposed approach, not a tested Visio implementation. Alternative tool
 
 [All projects](../README.md) · [Contribute](../../CONTRIBUTING.md)
 
-Thoughts about who Santa actually visits. [projects/001-global-delivery-route-planner/Philosophy.md](Philosophy)
+Thoughts about who Santa actually visits. [Philosophy](Philosophy.md)
