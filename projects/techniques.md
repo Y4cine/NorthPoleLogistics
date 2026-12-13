@@ -1,4 +1,6 @@
-# Find a technique
+# Find a Visio experiment
+
+Use the topics below to choose a drawing problem. Each brief has a proposed Visio starting point; no tested Visio implementation is included yet. Begin with shapes, Shape Data and ShapeSheet formulas, then compare an alternative tool if useful.
 
 ## Paths
 

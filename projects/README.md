@@ -1,6 +1,8 @@
-# Open project catalogue
+# Visio Christmas challenges
 
-Pick an idea, fork an experiment or try a second implementation. The last column describes what is available here.
+Start with a Visio drawing, a ShapeSheet formula or a shape with editable Shape Data. Each brief includes a proposed Visio starting point. Other tools and independent implementations are welcome.
+
+No Visio files ship yet. The last column describes what is currently available, not completed Visio functionality.
 
 | Brief | Department | Stage |
 |---|---|---|

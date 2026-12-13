@@ -1,4 +1,6 @@
-# Same problem, different tools
+# From Visio to other tools
+
+Start with the Visio drawing problem: moving parcel shapes should update a sleigh’s balance marker. Shape Data can hold mass and delivery order; ShapeSheet formulas can calculate moments from deck positions. This Visio approach is proposed and has not been implemented here.
 
 Use [the balance experiment](../projects/NPL-006/README.md) as a small portability test. Start at −90 and +90 cm. Expect 0 cm, then +30 cm after A, then 0 cm after B.
 

@@ -2,7 +2,7 @@
 
 Our earliest dispatch system consisted of a very long scroll and a gentleman with an excellent memory. Last winter we discovered that the scroll had been sorted alphabetically by first name, while the gentleman had been working by chimney height.
 
-The board has authorised a digital transformation programme. The budget remains unchanged at zero.
+The board has authorised a series of Christmas experiments in Microsoft Visio: responsive shapes, ShapeSheet calculations and diagrams with Shape Data. Other tools may submit a second opinion. The budget remains unchanged at zero.
 
 ## Who signs what?
 

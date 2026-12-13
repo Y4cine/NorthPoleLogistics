@@ -1,29 +1,34 @@
 # North Pole Logistics Inc.
 
-*Solving imaginary problems with real engineering.*
+*A Christmas workshop in Microsoft Visio.*
 
-Our sleigh passed its balance check at the depot. Then someone delivered the first present.
+What could Santa’s workshop do with Visio? Build a sleigh whose balance changes when you move a present, a route that helps calculate arrival times, or a Christmas greeting made from responsive shapes.
 
-**[Try the balance experiment](projects/NPL-006/README.md)** · [Browse 24 challenges](projects/README.md) · [Explore by technique](projects/techniques.md) · [Join in](CONTRIBUTING.md)
+North Pole Logistics is a collection of Christmas challenges for the Visguy community. The imaginary company gives the drawings a setting: Santa needs routes, the elves need wrapping templates, and Rudolph has questions about his duty roster. The starting point is **Visio: shapes, ShapeSheet formulas, Shape Data and drawings that respond when you change them**.
 
-Download the repository, then open `projects/NPL-006/balance.html` in a browser. No installation, account or network connection required. Press **Deliver A** and watch the dashed line.
+**[Browse the 24 Visio challenges](projects/README.md)** · [Find a technique](projects/techniques.md) · [Contribute](CONTRIBUTING.md)
 
-## What happens when you drag it?
+## Start with one drawing
 
-This workshop grew out of the Visguy Christmas challenge and a favourite Visio trick. Move one shape and the drawing tells you what just changed. We want to see how far that idea travels.
-
-Try a ShapeSheet formula, a drawing in Inkscape, a draw.io diagram backed by SQLite, an Access form, a spreadsheet or a few lines of JavaScript. A second solution to the same brief is especially welcome. [Compare approaches](docs/tools.md).
-
-## Three jobs currently vacant
-
-| Department | Assignment |
+| Challenge | First Visio experiment |
 |---|---|
-| Packaging | [Find out whether the paper you already cut will fit.](projects/NPL-007/README.md) |
-| Dispatch | [Let five towns calculate when Santa arrives.](projects/NPL-001/README.md) |
-| Marketing | [Make a festive greeting in your own language.](projects/NPL-018/README.md) |
+| [Christmas Greeting](projects/NPL-018/README.md) | Draw a greeting and let a Shape Data value change a letter’s appearance. |
+| [Dynamic Centre of Gravity](projects/NPL-006/README.md) | Move two parcel shapes along a sleigh and calculate the balance point. |
+| [Gift Wrapping Assistant](projects/NPL-007/README.md) | Enter a box’s dimensions and let the drawing calculate a wrapping outline. |
+| [Global Delivery Route Planner](projects/NPL-001/README.md) | Draw a route past five towns and investigate how their positions determine arrival times. |
 
-**Foundation v0.1** includes one working browser experiment and 23 other briefs. The sleigh fleet is still accepting applications.
+A small shape or one useful formula is enough to start. You do not need to build the whole department.
+
+## What is available now?
+
+The repository contains **24 briefs and one browser prototype**. It does **not yet contain a Visio drawing or stencil**. Each brief includes a proposed Visio starting point; these are invitations to experiment, not tested implementations.
+
+For a preview of the balance problem, download the repository and open `projects/NPL-006/balance.html` in a browser. Press **Deliver A** and watch the balance marker move. This prototype illustrates the calculation that a Visio version could use.
+
+## Beyond Visio
+
+Visio is the starting point, and looking beyond it is explicitly welcome. Try the same problem in Inkscape, draw.io, a spreadsheet, Access or code. Keep independent solutions and compare what each tool makes easy or difficult. You can participate without owning Visio. [Compare approaches](docs/tools.md).
 
 [Meet the company](docs/company.md) · [Roadmap](ROADMAP.md) · [Community](CODE_OF_CONDUCT.md) · [Reuse](LICENSE.md)
 
-Independent community project. The founder supplied the concept and examples. AI helped develop the briefs, documentation and browser prototype.
+Independent community project inspired by the Visguy Christmas challenge. The founder supplied the concept and examples. AI helped develop the briefs, documentation and browser prototype, and revise the documentation to make the Visio starting point explicit.
