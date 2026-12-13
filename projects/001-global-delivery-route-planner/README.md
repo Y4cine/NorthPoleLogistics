@@ -22,3 +22,5 @@ Draw five town shapes and a route in Visio. Keep stop duration in Shape Data and
 This is a proposed approach, not a tested Visio implementation. Alternative tools are welcome; describe how your version relates to this drawing problem.
 
 [All projects](../README.md) · [Contribute](../../CONTRIBUTING.md)
+
+Thoughts about who Santa actually visits. [Philosophy.md](Philosophy)
