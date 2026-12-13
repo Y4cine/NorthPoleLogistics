@@ -1,0 +1,57 @@
+{
+  "$comment": "North Pole Logistics design tokens. Source for docs/assets/css/tokens.css. Regenerate with: python3 branding/tools/build_tokens.py Fonts are not bundled: the named family is used if installed, otherwise the fallback stack.",
+  "version": "0.1",
+  "status": "approved direction, provisional assets",
+  "colors": {
+    "christmas-red": {
+      "value": "#E90812",
+      "use": "modern mark; large text only on parchment"
+    },
+    "deep-red": {
+      "value": "#B21009",
+      "use": "mark shadow, headings on light backgrounds"
+    },
+    "evergreen": {
+      "value": "#234C38",
+      "use": "heritage, links, dark panels"
+    },
+    "parchment": {
+      "value": "#F5E9D3",
+      "use": "heritage background"
+    },
+    "antique-gold": {
+      "value": "#B49450",
+      "use": "rules and ornaments, not text"
+    },
+    "workshop-ink": {
+      "value": "#303A38",
+      "use": "body text"
+    },
+    "snow-white": {
+      "value": "#FFFFFF",
+      "use": "modern mark, light background"
+    }
+  },
+  "fonts": {
+    "heading": {
+      "family": "Barlow Condensed",
+      "fallback": "'Roboto Condensed', 'Arial Narrow', 'Liberation Sans Narrow', system-ui, sans-serif",
+      "use": "headings, bold"
+    },
+    "body": {
+      "family": "Inter",
+      "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+      "use": "body text, regular"
+    },
+    "accent": {
+      "family": "Playfair Display",
+      "fallback": "Georgia, 'Times New Roman', serif",
+      "use": "mottos and slogans, italic"
+    },
+    "technical": {
+      "family": "IBM Plex Mono",
+      "fallback": "ui-monospace, Consolas, 'DejaVu Sans Mono', monospace",
+      "use": "technical data, ShapeSheet formulas"
+    }
+  }
+}

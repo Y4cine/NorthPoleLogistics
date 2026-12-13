@@ -1,0 +1,18 @@
+/* Company history page: one section per epoch. */
+.epochs { list-style: none; padding: 0; }
+.epoch { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; margin: 2.5rem 0; }
+.epoch .year {
+  font-family: var(--npl-font-heading); font-size: 2rem;
+  color: var(--npl-deep-red);
+  border-right: 2px solid var(--npl-antique-gold);
+}
+.epoch .placeholder { margin-top: 1rem; }
+@media (max-width: 36rem) {
+  .epoch { grid-template-columns: 1fr; }
+  .epoch .year { border-right: 0; border-bottom: 2px solid var(--npl-antique-gold); }
+}
+.epoch h2 { margin-bottom: 0.2rem; }
+.epoch .subtitle { margin-top: 0; font-family: var(--npl-font-accent); font-style: italic; }
+.epoch figure { margin: 1rem 0 0; }
+.epoch figure img { max-height: 12rem; }
+.epoch figcaption { font-size: 0.85rem; }

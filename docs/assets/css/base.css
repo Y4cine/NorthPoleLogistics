@@ -1,0 +1,52 @@
+/* Layout and shared components for the North Pole Logistics pages.
+   Uses only the variables from tokens.css. Fonts are not bundled yet; the fallbacks apply. */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--npl-parchment);
+  color: var(--npl-workshop-ink);
+  font-family: var(--npl-font-body);
+  line-height: 1.6;
+}
+
+main, .site-header, .site-footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+
+h1, h2, h3 { font-family: var(--npl-font-heading); font-weight: 700; line-height: 1.2; }
+h1 { color: var(--npl-deep-red); }          /* christmas-red is too light for text on parchment */
+h2 { color: var(--npl-evergreen); }
+.motto { font-family: var(--npl-font-accent); font-style: italic; }
+
+a { color: var(--npl-evergreen); }
+a:hover, a:focus { color: var(--npl-deep-red); }
+code { font-family: var(--npl-font-technical); }
+img { max-width: 100%; height: auto; }
+
+.site-header { padding-top: 1rem; border-bottom: 2px solid var(--npl-antique-gold); }
+.site-header nav a { margin-right: 1rem; }
+.site-footer { margin-top: 3rem; padding-bottom: 2rem; border-top: 1px solid var(--npl-antique-gold); font-size: 0.9rem; }
+
+/* Notice for fictional or provisional content */
+.notice { border-left: 4px solid var(--npl-deep-red); padding: 0.5rem 1rem; background: #fff8; }
+
+/* Stand-in for an asset that has not been delivered or approved */
+.placeholder {
+  display: block; text-align: center; padding: 2.5rem 1rem;
+  border: 2px dashed var(--npl-antique-gold);
+  font-family: var(--npl-font-technical); font-size: 0.85rem;
+}
+.placeholder::before { content: "PLACEHOLDER · "; font-weight: bold; }
+
+/* Logos and swatches */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.gallery figure { margin: 0; padding: 0.75rem; background: var(--npl-snow-white); text-align: center; }
+.gallery figcaption { font-size: 0.85rem; margin-top: 0.4rem; }
+.wide { margin: 1.5rem 0; }
+
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.swatch { border: 1px solid var(--npl-workshop-ink); }
+.swatch span { display: block; height: 4rem; }
+.swatch p { margin: 0.4rem; font-size: 0.85rem; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 0.4rem; border-bottom: 1px solid var(--npl-antique-gold); }
