@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>North Pole · Balance desk</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f0e5;color:#103d36;font:17px/1.5 system-ui;margin:6vw auto;padding:0 5%;max-width:900px}
+small{letter-spacing:.14em;font-weight:700}h1{font: bold clamp(32px,6vw,58px) Georgia;margin:.3em 0}article{background:white;border-radius:20px;padding:5%}
+section{margin:55px 10% 18px;height:80px;background:linear-gradient(90deg,#eef2ef 40%,#b7dfce 40% 60%,#eef2ef 60%);position:relative;border-bottom:7px solid #16473d}
+i{position:absolute;top:-35px;bottom:-12px;border-left:3px dashed #141414;pointer-events:none}
+b{position:absolute;transform:translateX(-50%);background:#a03228;color:white;padding:2px 9px;border-radius:4px;cursor:grab;touch-action:none;user-select:none}#boxB{top:36px;background:#215b78}
+aside{display:flex;justify-content:space-between;margin:0 6%;font-size:14px}label{display:block;margin:16px 0}input{width:100%;accent-color:#195346}
+button{color:white;background:#154c40;padding:12px;border:0;border-radius:7px;font:inherit;margin:4px}button:disabled{opacity:.45}output{display:block;font-weight:bold;margin:20px 0}
+</style>
+<small>NORTH POLE LOGISTICS &nbsp; / &nbsp; NPL–006</small>
+<h1>The second stop problem</h1>
+<p>Drag A and B onto opposite ends. Deliver A. Would you have cleared this flight for departure?</p>
+<article>
+<small>DECK POSITION · CM</small>
+<section id="deck"><b id="boxA">A</b><b id="boxB">B</b><i id="mark"></i></section>
+<aside><span>−100</span><span>0</span><span>+100</span></aside>
+<output id="result" aria-live="polite"></output>
+<label>A · 10 kg · <span id="va"></span><input id="a" type="range" min="-100" max="100" value="-90"></label>
+<label>B · 10 kg · <span id="vb"></span><input id="b" type="range" min="-100" max="100" value="90"></label>
+<button id="next">Deliver A</button><button id="reset">Reset</button>
+</article>
+<p>The dashed line marks the centre of gravity. The green band is our fictional ±20 cm target. The empty sleigh weighs 20 kg at zero. Both rows share one axis.</p>
+<script>
+const el=id=>document.getElementById(id), deck=el('deck'), next=el('next')
+let step=0
+function draw(){
+ let total=20,moment=0
+ for(const [j,key] of ['a','b'].entries()){
+  const slider=el(key), box=el('box'+key.toUpperCase()), x=Number(slider.value)
+  slider.disabled=box.hidden=j<step
+  box.style.left=(50+x/2)+'%'
+  el('v'+key).textContent=box.hidden?'delivered':x+' cm'
+  if(!box.hidden){total+=10;moment+=10*x}
+ }
+ const x=moment/total
+ el('mark').style.left=(50+x/2)+'%'
+ el('result').textContent=total+' kg · '+x.toFixed(1)+' cm · '+(Math.abs(x)<=20?'Within target':'Outside target')
+ next.disabled=step===2
+ next.textContent=['Deliver A','Deliver B','All delivered'][step]
+}
+for(const key of ['a','b']){
+ const box=el('box'+key.toUpperCase())
+ el(key).oninput=draw
+ box.onpointerdown=e=>box.setPointerCapture(e.pointerId)
+ box.onpointermove=e=>{
+  if(!box.hasPointerCapture(e.pointerId))return
+  const rect=deck.getBoundingClientRect()
+  el(key).value=Math.round(200*(e.clientX-rect.left)/rect.width-100)
+  draw()
+ }
+}
+next.onclick=()=>{step=Math.min(2,step+1);draw()}
+el('reset').onclick=()=>{step=0;el('a').value=-90;el('b').value=90;draw()}
+draw()
+</script></html>

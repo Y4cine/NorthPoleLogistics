@@ -1,0 +1,31 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*~
+*.swp
+*.swo
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Temporary files and dependencies
+*.tmp
+*.temp
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# Office lock files (keep editable project sources)
+~$*
+.~lock.*#

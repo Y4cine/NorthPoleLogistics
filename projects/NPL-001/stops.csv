@@ -1,0 +1,6 @@
+id,x,y,utc_offset_minutes,service_minutes
+A,0,0,120,6
+B,10,0,120,8
+C,10,10,60,12
+D,20,10,60,3
+E,20,20,0,5

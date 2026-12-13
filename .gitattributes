@@ -1,0 +1,16 @@
+# Normalize text while preserving binary project files.
+* text=auto
+*.md text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+*.csv text eol=lf
+*.svg text eol=lf
+*.vsdx binary
+*.vsdm binary
+*.xlsx binary
+*.xlsm binary
+*.accdb binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
