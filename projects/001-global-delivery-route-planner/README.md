@@ -21,6 +21,6 @@ Draw five town shapes and a route in Visio. Keep stop duration in Shape Data and
 
 This is a proposed approach, not a tested Visio implementation. Alternative tools are welcome; describe how your version relates to this drawing problem.
 
-[All projects](../README.md) · [Contribute](../../CONTRIBUTING.md)
+For the underlying assumptions regarding global coverage and participation, please refer to [*A World as We Wish It to Be*](../../company/a-world-as-we-wish-it-to-be.md).
 
-Which children does Santa visit? [A world as we wish it to be](world-as-we-wish.md)
+[All projects](../README.md) · [Contribute](../../CONTRIBUTING.md)

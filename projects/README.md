@@ -1,6 +1,6 @@
 # Visio Christmas challenges
 
-Start with a Visio drawing, a ShapeSheet formula or a shape with editable Shape Data. Each brief includes a proposed Visio starting point. Other tools and independent implementations are welcome.
+Start with a Visio drawing, a ShapeSheet formula or a shape with editable Shape Data. Each brief includes a proposed Visio starting point. Other tools and independent implementations are welcome. Shared assumptions and company policies that apply across challenges are kept in the [company world](../company/README.md).
 
 No Visio files ship yet. The last column describes what is currently available, not completed Visio functionality.
 

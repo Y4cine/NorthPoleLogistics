@@ -26,3 +26,5 @@ The gentleman with the excellent memory has announced his retirement. On enquiry
 With immediate effect, every department will record how its drawings work: which shape knows what, which formula does the work and what happens when someone drags it. Notes are to be filed in the [company handbook](../handbook/README.md). Unfinished notes are acceptable. Unwritten ones are not.
 
 The board expects the handbook to grow one drawing at a time. It has declined to set a target, having learned from the dashboard.
+
+Board policies and the assumptions behind our models are filed in the [company world](../company/README.md).

@@ -8,4 +8,6 @@ Start from a Visio drawing problem: a responsive shape, a ShapeSheet calculation
 
 For a trick, copy the [trick template](templates/trick.md) to `handbook/`, name the file after the technique (for example `handbook/disttopath-proximity-test.md`) and add it to the handbook list and the technique index. A trick may come from a brief, a forum thread or your own drawings.
 
+For a company policy, an assumption or a piece of company history, see the [company world](company/README.md). No technical knowledge is needed.
+
 For a new brief, agree the next free number with a maintainer, name the folder after the number and title (for example `025-reindeer-de-icing-station`) and add both catalogue links. Visio is the workshop’s starting point; alternative tools are explicitly welcome and Visio ownership is not required. Explain the connection to the drawing problem. No deadline or obligation to finish.

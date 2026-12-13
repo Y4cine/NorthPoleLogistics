@@ -126,6 +126,6 @@ The forum is still where we meet. Show your work, ask for help and argue about r
 
 AI is welcome at the workbench, and so is working without it. This project was itself developed with AI help. Tell us briefly what the AI suggested, which mistake you spotted the first time you dragged something, and what you actually tested. [How to contribute](CONTRIBUTING.md) · [Suggest a trick for the handbook](handbook/README.md).
 
-[Meet the company](docs/company.md) · [Branding workshop](branding/workshop/README.md) · [Roadmap](ROADMAP.md) · [Community](CODE_OF_CONDUCT.md) · [Reuse](LICENSE.md)
+[Meet the company](docs/company.md) · [Company world](company/README.md) · [Branding workshop](branding/workshop/README.md) · [Roadmap](ROADMAP.md) · [Community](CODE_OF_CONDUCT.md) · [Reuse](LICENSE.md)
 
 Independent community project inspired by the Visguy Christmas challenge. The founder supplied the concept and examples. AI helped develop the briefs, documentation and browser prototype, make the Visio starting point explicit, and retell the founding story from the founder’s notes. The provisional logo family and design board were developed with ChatGPT.
