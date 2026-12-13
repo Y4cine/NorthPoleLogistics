@@ -1,4 +1,4 @@
-# NPL-015 · Global Distribution Partners
+# 015 · Global Distribution Partners
 
 Partnerships / Idea / Data
 

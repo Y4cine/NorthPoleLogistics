@@ -7,4 +7,4 @@ about: What problem has the company discovered?
 
 ## Optional details
 
-Project ID, tool and version, expected behaviour, actual result or sketch.
+Project number, tool and version, expected behaviour, actual result or sketch.

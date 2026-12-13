@@ -1,4 +1,4 @@
-# NPL-004 · Reindeer Team Configurator
+# 004 · Reindeer Team Configurator
 
 Reindeer Resources / Idea / Constraints
 

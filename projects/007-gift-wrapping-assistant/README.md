@@ -1,4 +1,4 @@
-# NPL-007 · Gift Wrapping Assistant
+# 007 · Gift Wrapping Assistant
 
 Packaging / Concept / Geometry
 

@@ -1,4 +1,4 @@
-# NPL-008 · Wrapping Paper Optimizer
+# 008 · Wrapping Paper Optimizer
 
 Packaging / Idea / Geometry
 

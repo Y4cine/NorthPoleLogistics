@@ -1,4 +1,4 @@
-# NPL-009 · Custom Christmas Wrapping Paper
+# 009 · Custom Christmas Wrapping Paper
 
 Packaging / Idea / Graphics
 

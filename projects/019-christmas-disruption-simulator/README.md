@@ -1,4 +1,4 @@
-# NPL-019 · Christmas Disruption Simulator
+# 019 · Christmas Disruption Simulator
 
 Operations / Idea / Rules
 

@@ -1,4 +1,4 @@
-# NPL-002 · Midnight Zone Visualizer
+# 002 · Midnight Zone Visualizer
 
 Dispatch / Idea / Time
 

@@ -1,4 +1,4 @@
-# NPL-017 · Gift Manufacturing Process
+# 017 · Gift Manufacturing Process
 
 Engineering / Idea / Scheduling
 

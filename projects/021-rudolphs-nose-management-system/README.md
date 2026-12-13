@@ -1,4 +1,4 @@
-# NPL-021 · Rudolph’s Nose Management System
+# 021 · Rudolph’s Nose Management System
 
 Research / Idea / Rules
 

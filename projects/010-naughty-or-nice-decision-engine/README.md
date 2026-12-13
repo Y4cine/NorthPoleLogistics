@@ -1,4 +1,4 @@
-# NPL-010 · Naughty or Nice Decision Engine
+# 010 · Naughty or Nice Decision Engine
 
 Compliance / Idea / Rules
 

@@ -1,4 +1,4 @@
-# NPL-006 · Dynamic Centre of Gravity
+# 006 · Dynamic Centre of Gravity
 
 Fleet / Browser experiment / Geometry
 

@@ -1,4 +1,4 @@
-# NPL-022 · Chimney Compatibility Checker
+# 022 · Chimney Compatibility Checker
 
 Delivery / Idea / Geometry
 

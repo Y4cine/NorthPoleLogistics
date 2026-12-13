@@ -1,4 +1,4 @@
-# NPL-024 · Duplicate Gift Detection
+# 024 · Duplicate Gift Detection
 
 Quality / Idea / Data
 

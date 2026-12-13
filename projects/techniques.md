@@ -4,50 +4,56 @@ Use the topics below to choose a drawing problem. Each brief has a proposed Visi
 
 ## Paths
 
-- [NPL-001 · Global Delivery Route Planner](NPL-001/README.md)
-- [NPL-016 · Christmas Factory P&ID](NPL-016/README.md)
+- [001 · Global Delivery Route Planner](001-global-delivery-route-planner/README.md)
+- [016 · Christmas Factory P&ID](016-christmas-factory-pid/README.md)
 
 ## Time
 
-- [NPL-002 · Midnight Zone Visualizer](NPL-002/README.md)
-- [NPL-020 · Flying Distribution Centre](NPL-020/README.md)
+- [002 · Midnight Zone Visualizer](002-midnight-zone-visualizer/README.md)
+- [020 · Flying Distribution Centre](020-flying-distribution-centre/README.md)
 
 ## Scheduling
 
-- [NPL-003 · Fleet Management](NPL-003/README.md)
-- [NPL-012 · Elf Shift Scheduler](NPL-012/README.md)
-- [NPL-017 · Gift Manufacturing Process](NPL-017/README.md)
+- [003 · Fleet Management](003-fleet-management/README.md)
+- [012 · Elf Shift Scheduler](012-elf-shift-scheduler/README.md)
+- [017 · Gift Manufacturing Process](017-gift-manufacturing-process/README.md)
 
 ## Constraints
 
-- [NPL-004 · Reindeer Team Configurator](NPL-004/README.md)
+- [004 · Reindeer Team Configurator](004-reindeer-team-configurator/README.md)
 
 ## Geometry
 
-- [NPL-005 · Sleigh Loading Simulator](NPL-005/README.md)
-- [NPL-006 · Dynamic Centre of Gravity](NPL-006/README.md)
-- [NPL-007 · Gift Wrapping Assistant](NPL-007/README.md)
-- [NPL-008 · Wrapping Paper Optimizer](NPL-008/README.md)
-- [NPL-022 · Chimney Compatibility Checker](NPL-022/README.md)
+- [005 · Sleigh Loading Simulator](005-sleigh-loading-simulator/README.md)
+- [006 · Dynamic Centre of Gravity](006-dynamic-centre-of-gravity/README.md)
+- [007 · Gift Wrapping Assistant](007-gift-wrapping-assistant/README.md)
+- [008 · Wrapping Paper Optimizer](008-wrapping-paper-optimizer/README.md)
+- [022 · Chimney Compatibility Checker](022-chimney-compatibility-checker/README.md)
 
 ## Graphics
 
-- [NPL-009 · Custom Christmas Wrapping Paper](NPL-009/README.md)
-- [NPL-013 · Christmas Tree Dashboard](NPL-013/README.md)
-- [NPL-018 · Christmas Greeting](NPL-018/README.md)
+- [009 · Custom Christmas Wrapping Paper](009-custom-christmas-wrapping-paper/README.md)
+- [013 · Christmas Tree Dashboard](013-christmas-tree-dashboard/README.md)
+- [018 · Christmas Greeting](018-christmas-greeting/README.md)
 
 ## Rules
 
-- [NPL-010 · Naughty or Nice Decision Engine](NPL-010/README.md)
-- [NPL-019 · Christmas Disruption Simulator](NPL-019/README.md)
-- [NPL-021 · Rudolph’s Nose Management System](NPL-021/README.md)
+- [010 · Naughty or Nice Decision Engine](010-naughty-or-nice-decision-engine/README.md)
+- [019 · Christmas Disruption Simulator](019-christmas-disruption-simulator/README.md)
+- [021 · Rudolph’s Nose Management System](021-rudolphs-nose-management-system/README.md)
 
 ## Data
 
-- [NPL-011 · Cookie Consumption Simulator](NPL-011/README.md)
-- [NPL-014 · Executive Management Dashboard](NPL-014/README.md)
-- [NPL-015 · Global Distribution Partners](NPL-015/README.md)
-- [NPL-023 · Christmas Wish Change Management](NPL-023/README.md)
-- [NPL-024 · Duplicate Gift Detection](NPL-024/README.md)
+- [011 · Cookie Consumption Simulator](011-cookie-consumption-simulator/README.md)
+- [014 · Executive Management Dashboard](014-executive-management-dashboard/README.md)
+- [015 · Global Distribution Partners](015-global-distribution-partners/README.md)
+- [023 · Christmas Wish Change Management](023-christmas-wish-change-management/README.md)
+- [024 · Duplicate Gift Detection](024-duplicate-gift-detection/README.md)
 
-[Tool comparison](../docs/tools.md)
+## By ShapeSheet function
+
+Candidate functions named in the briefs. None of them has been tested here yet. Handbook pages will be listed here as well.
+
+- `DISTTOPATH`, `NEARESTPOINTONPATH`, `PATHLENGTH` · [001 · Global Delivery Route Planner](001-global-delivery-route-planner/README.md)
+
+[Tool comparison](../docs/tools.md) · [Handbook](../handbook/README.md)

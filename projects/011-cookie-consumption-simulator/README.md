@@ -1,4 +1,4 @@
-# NPL-011 · Cookie Consumption Simulator
+# 011 · Cookie Consumption Simulator
 
 Catering / Idea / Data
 

@@ -1,4 +1,4 @@
-# NPL-001 · Global Delivery Route Planner
+# 001 · Global Delivery Route Planner
 
 Dispatch / Concept / Paths
 

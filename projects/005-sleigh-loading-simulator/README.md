@@ -1,4 +1,4 @@
-# NPL-005 · Sleigh Loading Simulator
+# 005 · Sleigh Loading Simulator
 
 Fleet / Idea / Geometry
 

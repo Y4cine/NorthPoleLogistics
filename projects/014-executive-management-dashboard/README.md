@@ -1,4 +1,4 @@
-# NPL-014 · Executive Management Dashboard
+# 014 · Executive Management Dashboard
 
 Management / Idea / Data
 

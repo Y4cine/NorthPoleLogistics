@@ -1,4 +1,4 @@
-# NPL-023 · Christmas Wish Change Management
+# 023 · Christmas Wish Change Management
 
 Quality / Idea / Data
 

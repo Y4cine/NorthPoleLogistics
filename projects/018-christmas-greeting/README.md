@@ -1,4 +1,4 @@
-# NPL-018 · Christmas Greeting
+# 018 · Christmas Greeting
 
 Marketing / Idea / Graphics
 
